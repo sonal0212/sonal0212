@@ -12,6 +12,7 @@ I build the backend behind production GenAI: MCP servers that serve governed dat
 - 🏢 Software Engineer, AI & Data Platforms at **PetroIT Software Solutions** (Feb 2024 – present), Gurugram, India
 - 🧱 Backend: **Java (Spring Boot), Python (FastAPI), Node.js/TypeScript, PostgreSQL**
 - 🤖 GenAI: **MCP servers, RAG, embeddings and vector search, multi-model LLM routing, document AI**
+- 🔬 Currently: **fine-tuning Qwen3-VL with LoRA** for document AI (classification, splitting, field extraction), trained on human-verified and human-corrected outputs and adopted only if it wins a blind test against the current model
 - 🛡️ AI data governance: **data quality, lineage, RBAC, PII masking, audit trails, evaluation gates, drift monitoring**
 - 🎓 B.E. Computer Science, Chandigarh University (2024)
 
@@ -49,7 +50,8 @@ I like systems that are **production-ready, measurable and maintainable**, not j
 | Languages | Java, Python, SQL, TypeScript, JavaScript |
 | Backend | Spring Boot, FastAPI, Node.js/Express, REST APIs, microservices |
 | GenAI | MCP, RAG, embeddings, LangChain, LangGraph, Spring AI, prompt engineering |
-| LLMs | Claude, OpenAI GPT, Gemini, Llama, Mistral, DeepSeek, Ollama |
+| LLMs | Claude, OpenAI GPT, Gemini, Qwen, Llama, Mistral, DeepSeek, Ollama |
+| Fine-tuning | LoRA / QLoRA, vision-language models (Qwen3-VL), blind-test evaluation |
 | Data | PostgreSQL, pgvector, Qdrant, MySQL, MongoDB, Redis, DuckDB, Pandas |
 | Governance & MLOps | Data quality & lineage, RBAC, PII masking, evaluation gates, drift monitoring, Langfuse, Promptfoo |
 | DevOps | Docker, Kubernetes, AWS (EC2, S3), GitHub Actions, Jenkins, Prometheus, Grafana |
